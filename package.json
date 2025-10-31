@@ -2,7 +2,7 @@
   "name": "food_delevery",
   "version": "1.0.0",
   "description": "made production ready backend apis",
-  "main": "disk/server.js",
+  "main": "dist/server.js",
   "scripts": {
     "dev": "nodemon",
     "build": "tsc",
